@@ -18,7 +18,7 @@ modalCarta.addEventListener("click", () => {
 // Todo Oscuro + Soplido + Canción
 const overlay = document.querySelector(".overlay");
 const soplido = document.getElementById("soplido");
-const cancion = document.getElementById("cancion.mp3");
+const cancion = document.getElementById("cancion");
 const llama = document.querySelector(".llama");
 
 llama.addEventListener("click", () => {
